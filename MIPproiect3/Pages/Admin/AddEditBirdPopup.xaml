@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.Admin.AddEditBirdPopup"
+    BackgroundColor="#00000000">
+
+    <Frame
+        BackgroundColor="#1C2A1C"
+        CornerRadius="20"
+        Padding="20"
+        WidthRequest="400"
+        HasShadow="True"
+        BorderColor="#2F4A2F"
+        HorizontalOptions="Center"
+        VerticalOptions="Center">
+
+        <VerticalStackLayout Spacing="12">
+
+            <Label x:Name="PopupTitle"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="CommonNameEntry"
+                   Placeholder="Common name"
+                   TextColor="White"
+                   PlaceholderColor="#6B8B6B" />
+
+            <Entry x:Name="ScientificNameEntry"
+                   Placeholder="Scientific name"
+                   TextColor="White"
+                   PlaceholderColor="#6B8B6B" />
+
+            <Editor x:Name="DescriptionEditor"
+                    Placeholder="Description"
+                    HeightRequest="80"
+                    TextColor="White"
+                    PlaceholderColor="#6B8B6B" />
+
+            <Entry x:Name="ImageUrlEntry"
+                   Placeholder="Image URL"
+                   TextColor="White"
+                   PlaceholderColor="#6B8B6B" />
+
+            <Label x:Name="ErrorLabel"
+                   TextColor="Red"
+                   IsVisible="False"
+                   FontAttributes="Bold" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Button x:Name="SaveButton"
+                        Text="Save"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnSaveClicked" />
+
+                <Button Text="Cancel"
+                        BackgroundColor="#8B0000"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnCancelClicked" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+
+    </Frame>
+
+</ContentView>

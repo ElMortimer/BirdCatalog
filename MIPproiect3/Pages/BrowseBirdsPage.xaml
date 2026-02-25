@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.BrowseBirdsPage"
+    Title="Browse Birds"
+    BackgroundColor="#0A1F0A">
+
+    <Grid>
+
+        <Image Source="forest_bg.jpg"
+               Aspect="AspectFill"
+               Opacity="0.3" />
+
+        <BoxView>
+            <BoxView.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#000000AA" Offset="0.0" />
+                    <GradientStop Color="#0A1F0A" Offset="1.0" />
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+
+        <Grid RowDefinitions="Auto,Auto,Auto,*" Padding="20">
+
+            <ImageButton Grid.Row="0"
+             BackgroundColor="Transparent"
+             HeightRequest="40"
+             WidthRequest="40"
+             HorizontalOptions="Start"
+             VerticalOptions="Start"
+             Margin="0,10,0,0"
+             Clicked="OnBackClicked">
+                <ImageButton.Source>
+                    <FontImageSource Glyph="←"
+                         FontSize="28"
+                         Color="White"/>
+                </ImageButton.Source>
+            </ImageButton>
+
+
+            <VerticalStackLayout Grid.Row="1" Spacing="8" Margin="0,10,0,20">
+                <Label Text="Bird Catalog"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center" />
+                <Label Text="Browse all bird species"
+                       FontSize="14"
+                       TextColor="#A5BFA5"
+                       HorizontalOptions="Center"
+                       Opacity="0.8" />
+            </VerticalStackLayout>
+
+            <Frame Grid.Row="2"
+                   BackgroundColor="#1C2A1C99"
+                   CornerRadius="12"
+                   Padding="0"
+                   HasShadow="False"
+                   BorderColor="#2F4A2F"
+                   Margin="0,0,0,15">
+                <Entry x:Name="SearchEntry"
+                       Placeholder="Search birds..."
+                       PlaceholderColor="#6B8B6B"
+                       TextColor="White"
+                       FontSize="15"
+                       Margin="15,12"
+                       TextChanged="OnSearchTextChanged" />
+            </Frame>
+
+            <CollectionView x:Name="BirdsCollection"
+                            Grid.Row="3"
+                            VerticalOptions="FillAndExpand"
+                            SelectionMode="None">
+
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Vertical" ItemSpacing="12" />
+                </CollectionView.ItemsLayout>
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BackgroundColor="#1C2A1C99"
+                               CornerRadius="15"
+                               Padding="15"
+                               HasShadow="True"
+                               BorderColor="#2F4A2F"
+                               Margin="0">
+
+                            <Grid ColumnDefinitions="60,*,Auto" ColumnSpacing="15">
+
+                                <Frame Grid.Column="0"
+                                       BackgroundColor="#2F4A2F"
+                                       CornerRadius="30"
+                                       HeightRequest="60"
+                                       WidthRequest="60"
+                                       HasShadow="False"
+                                       Padding="0"
+                                       BorderColor="#3D5A3D"
+                                       VerticalOptions="Center">
+                                    <Label Text="🐦"
+                                           FontSize="30"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center" />
+                                </Frame>
+
+                                <VerticalStackLayout Grid.Column="1"
+                                                     VerticalOptions="Center"
+                                                     Spacing="5">
+                                    <Label Text="{Binding CommonName}"
+                                           FontAttributes="Bold"
+                                           FontSize="18"
+                                           TextColor="White" />
+                                    <Label Text="{Binding ScientificName}"
+                                           FontSize="13"
+                                           FontAttributes="Italic"
+                                           TextColor="#A5BFA5" />
+                                </VerticalStackLayout>
+
+                                <Label Grid.Column="2"
+                                       Text="›"
+                                       FontSize="32"
+                                       TextColor="#4CAF50"
+                                       VerticalOptions="Center"
+                                       HorizontalOptions="End" />
+
+                            </Grid>
+
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnBirdTapped"
+                                                      CommandParameter="{Binding}" />
+                            </Frame.GestureRecognizers>
+
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+                <CollectionView.EmptyView>
+                    <VerticalStackLayout VerticalOptions="Center"
+                                         HorizontalOptions="Center"
+                                         Spacing="10"
+                                         Padding="40">
+                        <Label Text="🔍"
+                               FontSize="48"
+                               HorizontalOptions="Center" />
+                        <Label Text="No birds found"
+                               TextColor="White"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center" />
+                        <Label Text="Try a different search term"
+                               TextColor="#6B8B6B"
+                               FontSize="14"
+                               HorizontalOptions="Center" />
+                    </VerticalStackLayout>
+                </CollectionView.EmptyView>
+
+            </CollectionView>
+          
+        </Grid>
+        <Grid x:Name="PopupContainer"
+      BackgroundColor="#00000088"
+      IsVisible="False"
+      InputTransparent="False">
+        </Grid>
+
+    </Grid>
+
+</ContentPage>

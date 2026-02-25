@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.AddSightingPopup"
+    BackgroundColor="#00000000">
+
+    <Frame
+        BackgroundColor="#1C2A1C"
+        CornerRadius="20"
+        Padding="20"
+        WidthRequest="330"
+        HasShadow="True"
+        BorderColor="#2F4A2F"
+        HorizontalOptions="Center"
+        VerticalOptions="Center">
+
+        <VerticalStackLayout Spacing="12">
+
+            <Label Text="Add New Sighting"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <Picker x:Name="BirdPicker"
+                    Title="Select bird"
+                    TextColor="White"
+                    TitleColor="#6B8B6B" />
+
+            <Entry x:Name="LocationEntry"
+                   Placeholder="Location"
+                   TextColor="White"
+                   PlaceholderColor="#6B8B6B" />
+
+            <Editor x:Name="NotesEditor"
+                    Placeholder="Notes (optional)"
+                    HeightRequest="80"
+                    TextColor="White"
+                    PlaceholderColor="#6B8B6B" />
+
+            <DatePicker x:Name="DatePicker"
+                        TextColor="White" />
+
+            <Stepper x:Name="CountStepper"
+                     Minimum="1"
+                     Maximum="20"
+                     Increment="1"
+                     ValueChanged="OnCountChanged" />
+
+            <Label x:Name="CountLabel"
+                   Text="1 bird"
+                   TextColor="#A5BFA5"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="ErrorLabel"
+                   TextColor="Red"
+                   IsVisible="False"
+                   FontAttributes="Bold" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Save"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnSaveClicked" />
+
+                <Button Text="Cancel"
+                        BackgroundColor="#8B0000"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnCancelClicked" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+
+    </Frame>
+
+</ContentView>

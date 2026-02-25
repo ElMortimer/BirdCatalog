@@ -1,0 +1,259 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="BirdCatalog.Pages.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#0A1F0A">
+
+    <Grid>
+
+        <Image Source="forest_bg.jpg"
+               Aspect="AspectFill"
+               Opacity="0.3" />
+
+        <BoxView>
+            <BoxView.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#000000AA" Offset="0.0" />
+                    <GradientStop Color="#0A1F0A" Offset="1.0" />
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+
+        <ScrollView>
+            <VerticalStackLayout Padding="25" Spacing="20">
+
+                <Frame BackgroundColor="#1C2A1C99"
+                       CornerRadius="20"
+                       Padding="20"
+                       HasShadow="True"
+                       BorderColor="#2F4A2F">
+
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="15">
+
+                        <Frame Grid.Column="0"
+                               BackgroundColor="#1A3D1A"
+                               CornerRadius="35"
+                               HeightRequest="70"
+                               WidthRequest="70"
+                               HasShadow="False"
+                               Padding="0"
+                               BorderColor="#4CAF50"
+                               VerticalOptions="Center">
+                            <Image Source="bird_icon.png"
+                                   HeightRequest="50"
+                                   WidthRequest="50"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center" />
+                        </Frame>
+
+                        <VerticalStackLayout Grid.Column="1"
+                                             VerticalOptions="Center"
+                                             Spacing="5">
+                            <Label Text="Welcome back!"
+                                   TextColor="#A5BFA5"
+                                   FontSize="14" />
+                            <Label x:Name="UsernameLabel"
+                                   Text="Loading..."
+                                   TextColor="White"
+                                   FontSize="24"
+                                   FontAttributes="Bold" />
+                            <Label x:Name="StatsLabel"
+                                   Text="Loading stats..."
+                                   TextColor="#A5BFA5"
+                                   FontSize="13" />
+                        </VerticalStackLayout>
+
+                        <Button Grid.Column="2"
+                                Text="Logout"
+                                Clicked="OnLogoutClicked"
+                                BackgroundColor="#8B3A3A"
+                                TextColor="White"
+                                CornerRadius="10"
+                                HeightRequest="40"
+                                WidthRequest="90"
+                                FontSize="14"
+                                VerticalOptions="Center" />
+                    </Grid>
+                </Frame>
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="15" RowSpacing="15">
+
+                    <Frame Grid.Column="0"
+                           BackgroundColor="#1C2A1C99"
+                           CornerRadius="15"
+                           Padding="20"
+                           HasShadow="True"
+                           BorderColor="#2F4A2F">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="🐦"
+                                   FontSize="32"
+                                   HorizontalOptions="Center" />
+                            <Label x:Name="TotalSightingsLabel"
+                                   Text="0"
+                                   TextColor="#4CAF50"
+                                   FontSize="32"
+                                   FontAttributes="Bold"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Total Sightings"
+                                   TextColor="#A5BFA5"
+                                   FontSize="13"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="1"
+                           BackgroundColor="#1C2A1C99"
+                           CornerRadius="15"
+                           Padding="20"
+                           HasShadow="True"
+                           BorderColor="#2F4A2F">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="🦅"
+                                   FontSize="32"
+                                   HorizontalOptions="Center" />
+                            <Label x:Name="UniqueSpeciesLabel"
+                                   Text="0"
+                                   TextColor="#4CAF50"
+                                   FontSize="32"
+                                   FontAttributes="Bold"
+                                   HorizontalOptions="Center" />
+                            <Label Text="Unique Species"
+                                   TextColor="#A5BFA5"
+                                   FontSize="13"
+                                   HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <Label Text="QUICK ACTIONS"
+                       TextColor="#A5BFA5"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       Margin="5,10,0,0" />
+
+                <Frame BackgroundColor="#4CAF50"
+                       CornerRadius="15"
+                       Padding="0"
+                       HasShadow="True">
+                    <Button Text="➕ Add New Sighting"
+                            Clicked="OnAddSightingClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="White"
+                            FontSize="18"
+                            FontAttributes="Bold"
+                            HeightRequest="60" />
+                </Frame>
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="15" RowSpacing="15">
+
+                    <Frame Grid.Column="0"
+                           BackgroundColor="#1C2A1C99"
+                           CornerRadius="15"
+                           Padding="0"
+                           HasShadow="True"
+                           BorderColor="#2F4A2F">
+                        <Button Text="📋 My Sightings"
+                                Clicked="OnMySightingsClicked"
+                                BackgroundColor="Transparent"
+                                TextColor="White"
+                                FontSize="15"
+                                HeightRequest="80"
+                                VerticalOptions="FillAndExpand" />
+                    </Frame>
+
+                    <Frame Grid.Column="1"
+                           BackgroundColor="#1C2A1C99"
+                           CornerRadius="15"
+                           Padding="0"
+                           HasShadow="True"
+                           BorderColor="#2F4A2F">
+                        <Button Text="🔍 Browse Birds"
+                                Clicked="OnBrowseBirdsClicked"
+                                BackgroundColor="Transparent"
+                                TextColor="White"
+                                FontSize="15"
+                                HeightRequest="80"
+                                VerticalOptions="FillAndExpand" />
+                    </Frame>
+                </Grid>
+
+                <Label Text="MY STATISTICS"
+                       TextColor="#A5BFA5"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       Margin="5,10,0,0" />
+
+                <Frame BackgroundColor="#1C2A1C99"
+                       CornerRadius="15"
+                       Padding="0"
+                       HasShadow="True"
+                       BorderColor="#2F4A2F">
+                    <Button Text="📊 View Statistics"
+                            Clicked="OnStatisticsClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="White"
+                            FontSize="16"
+                            HeightRequest="60" />
+                </Frame>
+
+                <Label Text="RECENT SIGHTINGS"
+                       TextColor="#A5BFA5"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       Margin="5,10,0,0" />
+
+                <Frame BackgroundColor="#1C2A1C99"
+                       CornerRadius="15"
+                       Padding="20"
+                       HasShadow="True"
+                       BorderColor="#2F4A2F">
+                    <VerticalStackLayout x:Name="RecentSightingsContainer"
+                                         Spacing="10">
+                        <Label Text="No recent sightings"
+                               TextColor="#6B8B6B"
+                               FontSize="14"
+                               HorizontalOptions="Center"
+                               Margin="0,20" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <VerticalStackLayout x:Name="AdminSection"
+                                     IsVisible="False"
+                                     Spacing="10">
+                    <Label Text="ADMIN TOOLS"
+                           TextColor="#FFB4B4"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           Margin="5,10,0,0" />
+
+                    <Frame BackgroundColor="#4D1F1F99"
+                           CornerRadius="15"
+                           Padding="0"
+                           HasShadow="True"
+                           BorderColor="#8B3A3A">
+                    </Frame>
+
+                    <Button Text="Admin Tools"
+                            x:Name="AdminButton"
+                            IsVisible="False"
+                            Clicked="OnAdminToolsClicked"/> 
+                </VerticalStackLayout>
+
+                <Label Text="Bird Catalog © 2026"
+                       TextColor="#6B8B6B"
+                       FontSize="11"
+                       HorizontalOptions="Center"
+                       Margin="0,20,0,10" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Grid x:Name="PopupContainer"
+      BackgroundColor="#00000088"
+      IsVisible="False"
+      InputTransparent="False" />
+
+    </Grid>
+
+</ContentPage>

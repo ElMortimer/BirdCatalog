@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.Admin.AdminDashboardPage"
+    Title="Admin Tools"
+    BackgroundColor="#0A1F0A">
+
+    <Grid>
+
+        <Image Source="forest_bg.jpg"
+               Aspect="AspectFill"
+               Opacity="0.3" />
+
+        <BoxView>
+            <BoxView.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#000000AA" Offset="0.0" />
+                    <GradientStop Color="#0A1F0A" Offset="1.0" />
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+
+        <Grid RowDefinitions="Auto,Auto,*" Padding="20">
+
+            <VerticalStackLayout Grid.Row="0" Spacing="8" Margin="0,20,0,30">
+                <Label Text="Admin Panel"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center" />
+                <Label Text="Manage users and birds"
+                       FontSize="14"
+                       TextColor="#A5BFA5"
+                       HorizontalOptions="Center"
+                       Opacity="0.8" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Grid.Row="2" Spacing="20">
+
+                <Frame BackgroundColor="#1C2A1C99"
+                       CornerRadius="18"
+                       Padding="20"
+                       HasShadow="True"
+                       BorderColor="#2F4A2F">
+
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="15">
+
+                        <Label Text="👤"
+                               FontSize="32"
+                               VerticalOptions="Center" />
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="4">
+                            <Label Text="Manage Users"
+                                   FontSize="20"
+                                   FontAttributes="Bold"
+                                   TextColor="White" />
+                            <Label Text="Create, edit or remove accounts"
+                                   FontSize="13"
+                                   TextColor="#A5BFA5" />
+                        </VerticalStackLayout>
+
+                        <Label Grid.Column="2"
+                               Text="›"
+                               FontSize="36"
+                               TextColor="#4CAF50"
+                               VerticalOptions="Center" />
+
+                    </Grid>
+
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnUsersClicked"/>
+                    </Frame.GestureRecognizers>
+                </Frame>
+
+                <Frame BackgroundColor="#1C2A1C99"
+                       CornerRadius="18"
+                       Padding="20"
+                       HasShadow="True"
+                       BorderColor="#2F4A2F">
+
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="15">
+
+                        <Label Text="🐦"
+                               FontSize="32"
+                               VerticalOptions="Center" />
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="4">
+                            <Label Text="Manage Birds"
+                                   FontSize="20"
+                                   FontAttributes="Bold"
+                                   TextColor="White" />
+                            <Label Text="Add, update or delete species"
+                                   FontSize="13"
+                                   TextColor="#A5BFA5" />
+                        </VerticalStackLayout>
+
+                        <Label Grid.Column="2"
+                               Text="›"
+                               FontSize="36"
+                               TextColor="#4CAF50"
+                               VerticalOptions="Center" />
+
+                    </Grid>
+
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnBirdsClicked"/>
+                    </Frame.GestureRecognizers>
+                </Frame>
+
+            </VerticalStackLayout>
+
+        </Grid>
+
+    </Grid>
+</ContentPage>

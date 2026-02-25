@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.SightingDetailsPopup"
+    BackgroundColor="#00000000">
+
+    <Frame
+        BackgroundColor="#1C2A1C"
+        CornerRadius="20"
+        Padding="20"
+        WidthRequest="330"
+        HasShadow="True"
+        BorderColor="#2F4A2F"
+        HorizontalOptions="Center"
+        VerticalOptions="Center">
+
+        <VerticalStackLayout Spacing="12">
+
+            <Label x:Name="BirdNameLabel"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <Image x:Name="BirdImage"
+                   HeightRequest="150"
+                   Aspect="AspectFill"
+                   Margin="0,10"
+                   BackgroundColor="#00000033"
+                   CornerRadius="12" />
+
+            <Label x:Name="LocationLabel"
+                   TextColor="#A5BFA5"
+                   FontSize="16" />
+
+            <Label x:Name="DateLabel"
+                   TextColor="#6B8B6B"
+                   FontSize="14" />
+
+            <Label x:Name="CountLabel"
+                   TextColor="#4CAF50"
+                   FontSize="18"
+                   FontAttributes="Bold" />
+
+            <Label x:Name="NotesLabel"
+                   TextColor="White"
+                   FontSize="14"
+                   LineBreakMode="WordWrap" />
+
+            <HorizontalStackLayout Spacing="10" Margin="0,10,0,0">
+                <Button Text="Edit"
+                        BackgroundColor="#FFA726"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnEditClicked" />
+
+                <Button Text="Delete"
+                        BackgroundColor="#E57373"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnDeleteClicked" />
+
+                <Button Text="Close"
+                        BackgroundColor="#555"
+                        TextColor="White"
+                        CornerRadius="12"
+                        Clicked="OnCloseClicked" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+
+    </Frame>
+
+</ContentView>

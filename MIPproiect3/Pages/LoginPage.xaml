@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="BirdCatalog.Pages.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#0A1F0A">
+
+    <Grid>
+
+        <Image Source="forest_bg.jpg"
+               Aspect="AspectFill"
+               Opacity="0.4" />
+
+        <BoxView>
+            <BoxView.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#000000AA" Offset="0.0" />
+                    <GradientStop Color="#0A1F0A" Offset="1.0" />
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+
+        <VerticalStackLayout VerticalOptions="Center"
+                             Spacing="25"
+                             Padding="30">
+
+            <Frame BackgroundColor="#1A3D1A"
+                   CornerRadius="60"
+                   HeightRequest="120"
+                   WidthRequest="120"
+                   HorizontalOptions="Center"
+                   HasShadow="False"
+                   Padding="0"
+                   BorderColor="#4CAF50"
+                   Opacity="0.95">
+
+                <Image Source="bird_icon.png"
+                       HeightRequest="90"
+                       WidthRequest="90"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+            </Frame>
+
+            <VerticalStackLayout Spacing="5" HorizontalOptions="Center">
+                <Label Text="Bird Catalog"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center" />
+
+                <Label Text="Track your birdwatching adventures"
+                       FontSize="14"
+                       TextColor="#A5BFA5"
+                       HorizontalOptions="Center"
+                       Opacity="0.8" />
+            </VerticalStackLayout>
+
+            <Frame BackgroundColor="#1C2A1C99"
+                   CornerRadius="20"
+                   Padding="25"
+                   WidthRequest="400"
+                   HorizontalOptions="Center"
+                   HasShadow="True"
+                   BorderColor="#2F4A2F">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="USERNAME"
+                               TextColor="#A5BFA5"
+                               FontSize="11"
+                               FontAttributes="Bold"
+                               Margin="4,0,0,0" />
+
+                        <Frame BackgroundColor="#2F4A2F"
+                               CornerRadius="10"
+                               Padding="0"
+                               HeightRequest="48"
+                               HasShadow="False"
+                               BorderColor="#3D5A3D">
+                            <Entry x:Name="UsernameEntry"
+                                   Placeholder="Enter your username"
+                                   PlaceholderColor="#6B8B6B"
+                                   TextColor="White"
+                                   FontSize="15"
+                                   HeightRequest="48"
+                                   VerticalOptions="FillAndExpand"
+                                   Margin="12,0" />
+                        </Frame>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="PASSWORD"
+                               TextColor="#A5BFA5"
+                               FontSize="11"
+                               FontAttributes="Bold"
+                               Margin="4,0,0,0" />
+
+                        <Frame BackgroundColor="#2F4A2F"
+                               CornerRadius="10"
+                               Padding="0"
+                               HeightRequest="48"
+                               HasShadow="False"
+                               BorderColor="#3D5A3D">
+                            <Entry x:Name="PasswordEntry"
+                                   Placeholder="Enter your password"
+                                   PlaceholderColor="#6B8B6B"
+                                   TextColor="White"
+                                   IsPassword="True"
+                                   FontSize="15"
+                                   HeightRequest="48"
+                                   VerticalOptions="FillAndExpand"
+                                   Margin="12,0" />
+                        </Frame>
+                    </VerticalStackLayout>
+
+                    <Frame x:Name="ErrorFrame"
+                           IsVisible="False"
+                           BackgroundColor="#4D1F1F"
+                           CornerRadius="8"
+                           Padding="10"
+                           HasShadow="False"
+                           BorderColor="#8B3A3A">
+                        <Label x:Name="ErrorLabel"
+                               TextColor="#FFB4B4"
+                               FontSize="13"
+                               HorizontalTextAlignment="Center" />
+                    </Frame>
+
+                    <Button x:Name="LoginButton"
+                            Text="Login"
+                            Clicked="OnLoginClicked"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White"
+                            CornerRadius="10"
+                            HeightRequest="48"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            Margin="0,5,0,0" />
+
+                    <Grid ColumnDefinitions="*,Auto,*" Margin="0,5,0,0">
+                        <BoxView Grid.Column="0"
+                                 Color="#3D5A3D"
+                                 HeightRequest="1"
+                                 VerticalOptions="Center" />
+                        <Label Grid.Column="1"
+                               Text="or"
+                               TextColor="#6B8B6B"
+                               FontSize="13"
+                               Margin="12,0" />
+                        <BoxView Grid.Column="2"
+                                 Color="#3D5A3D"
+                                 HeightRequest="1"
+                                 VerticalOptions="Center" />
+                    </Grid>
+
+                    <Button Text="Create Account"
+                            Clicked="OnRegisterClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="#4CAF50"
+                            BorderColor="#4CAF50"
+                            BorderWidth="2"
+                            CornerRadius="10"
+                            HeightRequest="48"
+                            FontSize="15"
+                            FontAttributes="Bold" />
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+        </VerticalStackLayout>
+
+    </Grid>
+
+</ContentPage>

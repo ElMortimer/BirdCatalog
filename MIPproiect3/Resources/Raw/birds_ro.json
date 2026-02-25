@@ -1,0 +1,308 @@
+﻿[
+    {
+        "CommonName": "Mierlă",
+        "ScientificName": "Turdus merula",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Pițigoi albastru",
+        "ScientificName": "Cyanistes caeruleus",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Pițigoi mare",
+        "ScientificName": "Parus major",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Vrăbiuță de casă",
+        "ScientificName": "Passer domesticus",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Vrăbiuță de câmp",
+        "ScientificName": "Passer montanus",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Graur",
+        "ScientificName": "Sturnus vulgaris",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Guguștiuc",
+        "ScientificName": "Streptopelia decaocto",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Porumbel gulerat",
+        "ScientificName": "Columba palumbus",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Barză albă",
+        "ScientificName": "Ciconia ciconia",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Barză neagră",
+        "ScientificName": "Ciconia nigra",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Rândunică",
+        "ScientificName": "Hirundo rustica",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Sticlete",
+        "ScientificName": "Carduelis carduelis",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Cinteză",
+        "ScientificName": "Fringilla coelebs",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Codobatură albă",
+        "ScientificName": "Motacilla alba",
+        "ImageUrl": "aa"
+    },
+    {
+        "CommonName": "Prigorie",
+        "ScientificName": "Merops apiaster",
+        "ImageUrl": "aa"
+    },
+
+    {
+        "CommonName": "Pescăruș argintiu",
+        "ScientificName": "Larus argentatus",
+        "ImageUrl": "pescarus_argintiu.jpg"
+    },
+    {
+        "CommonName": "Pescăruș râzător",
+        "ScientificName": "Chroicocephalus ridibundus",
+        "ImageUrl": "pescarus_razator.jpg"
+    },
+    {
+        "CommonName": "Cioară de semănătură",
+        "ScientificName": "Corvus frugilegus",
+        "ImageUrl": "cioara_semanatura.jpg"
+    },
+    {
+        "CommonName": "Cioară grivă",
+        "ScientificName": "Corvus cornix",
+        "ImageUrl": "cioara_griva.jpg"
+    },
+    {
+        "CommonName": "Stăncuță",
+        "ScientificName": "Coloeus monedula",
+        "ImageUrl": "stancuta.jpg"
+    },
+    {
+        "CommonName": "Coțofană",
+        "ScientificName": "Pica pica",
+        "ImageUrl": "cotofana.jpg"
+    },
+    {
+        "CommonName": "Corb",
+        "ScientificName": "Corvus corax",
+        "ImageUrl": "corb.jpg"
+    },
+    {
+        "CommonName": "Cuc",
+        "ScientificName": "Cuculus canorus",
+        "ImageUrl": "cuc.jpg"
+    },
+    {
+        "CommonName": "Ciocănitoare pestriță mare",
+        "ScientificName": "Dendrocopos major",
+        "ImageUrl": "ciocanitoare_pestrita_mare.jpg"
+    },
+    {
+        "CommonName": "Ciocănitoare verde",
+        "ScientificName": "Picus viridis",
+        "ImageUrl": "ciocanitoare_verde.jpg"
+    },
+    {
+        "CommonName": "Ciocănitoare de grădină",
+        "ScientificName": "Dendrocopos syriacus",
+        "ImageUrl": "ciocanitoare_gradina.jpg"
+    },
+    {
+        "CommonName": "Uliu porumbar",
+        "ScientificName": "Accipiter gentilis",
+        "ImageUrl": "uliu_porumbar.jpg"
+    },
+    {
+        "CommonName": "Uliu păsărar",
+        "ScientificName": "Accipiter nisus",
+        "ImageUrl": "uliu_pasarar.jpg"
+    },
+    {
+        "CommonName": "Șorecar comun",
+        "ScientificName": "Buteo buteo",
+        "ImageUrl": "sorecar_comun.jpg"
+    },
+    {
+        "CommonName": "Vânturel roșu",
+        "ScientificName": "Falco tinnunculus",
+        "ImageUrl": "vanturel_rosu.jpg"
+    },
+    {
+        "CommonName": "Șoim călător",
+        "ScientificName": "Falco peregrinus",
+        "ImageUrl": "soim_calator.jpg"
+    },
+    {
+        "CommonName": "Acvilă țipătoare mică",
+        "ScientificName": "Clanga pomarina",
+        "ImageUrl": "acvila_tipatoare_mica.jpg"
+    },
+    {
+        "CommonName": "Acvilă de munte",
+        "ScientificName": "Aquila chrysaetos",
+        "ImageUrl": "acvila_munte.jpg"
+    },
+    {
+        "CommonName": "Egreta mare",
+        "ScientificName": "Ardea alba",
+        "ImageUrl": "egreta_mare.jpg"
+    },
+    {
+        "CommonName": "Egreta mică",
+        "ScientificName": "Egretta garzetta",
+        "ImageUrl": "egreta_mica.jpg"
+    },
+    {
+        "CommonName": "Stârc cenușiu",
+        "ScientificName": "Ardea cinerea",
+        "ImageUrl": "starc_cenusiu.jpg"
+    },
+    {
+        "CommonName": "Stârc roșu",
+        "ScientificName": "Ardea purpurea",
+        "ImageUrl": "starc_rosu.jpg"
+    },
+    {
+        "CommonName": "Lișiță",
+        "ScientificName": "Fulica atra",
+        "ImageUrl": "lisita.jpg"
+    },
+    {
+        "CommonName": "Rață mare",
+        "ScientificName": "Anas platyrhynchos",
+        "ImageUrl": "rata_mare.jpg"
+    },
+    {
+        "CommonName": "Rață mică",
+        "ScientificName": "Anas crecca",
+        "ImageUrl": "rata_mica.jpg"
+    },
+    {
+        "CommonName": "Gâscă de vară",
+        "ScientificName": "Anser anser",
+        "ImageUrl": "gasca_vara.jpg"
+    },
+    {
+        "CommonName": "Gâscă cu gât roșu",
+        "ScientificName": "Branta ruficollis",
+        "ImageUrl": "gasca_gat_rosu.jpg"
+    },
+    {
+        "CommonName": "Pelican comun",
+        "ScientificName": "Pelecanus onocrotalus",
+        "ImageUrl": "pelican_comun.jpg"
+    },
+    {
+        "CommonName": "Pelican creț",
+        "ScientificName": "Pelecanus crispus",
+        "ImageUrl": "pelican_cret.jpg"
+    },
+    {
+        "CommonName": "Cormoran mare",
+        "ScientificName": "Phalacrocorax carbo",
+        "ImageUrl": "cormoran_mare.jpg"
+    },
+    {
+        "CommonName": "Cormoran mic",
+        "ScientificName": "Microcarbo pygmeus",
+        "ImageUrl": "cormoran_mic.jpg"
+    },
+    {
+        "CommonName": "Bufniță mare",
+        "ScientificName": "Bubo bubo",
+        "ImageUrl": "bufnita_mare.jpg"
+    },
+    {
+        "CommonName": "Huhurez mare",
+        "ScientificName": "Strix aluco",
+        "ImageUrl": "huhurez_mare.jpg"
+    },
+    {
+        "CommonName": "Cucuvea",
+        "ScientificName": "Athene noctua",
+        "ImageUrl": "cucuvea.jpg"
+    },
+    {
+        "CommonName": "Privighetoare",
+        "ScientificName": "Luscinia megarhynchos",
+        "ImageUrl": "privighetoare.jpg"
+    },
+    {
+        "CommonName": "Rouă de pădure",
+        "ScientificName": "Erithacus rubecula",
+        "ImageUrl": "roua_padure.jpg"
+    },
+    {
+        "CommonName": "Silvie cu cap negru",
+        "ScientificName": "Sylvia atricapilla",
+        "ImageUrl": "silvie_cap_negru.jpg"
+    },
+    {
+        "CommonName": "Silvie mică",
+        "ScientificName": "Sylvia curruca",
+        "ImageUrl": "silvie_mica.jpg"
+    },
+    {
+        "CommonName": "Silvie de câmp",
+        "ScientificName": "Sylvia communis",
+        "ImageUrl": "silvie_camp.jpg"
+    },
+    {
+        "CommonName": "Mătăsar",
+        "ScientificName": "Bombycilla garrulus",
+        "ImageUrl": "matasar.jpg"
+    },
+    {
+        "CommonName": "Pitulice mică",
+        "ScientificName": "Phylloscopus collybita",
+        "ImageUrl": "pitulice_mica.jpg"
+    },
+    {
+        "CommonName": "Pitulice fluierătoare",
+        "ScientificName": "Phylloscopus sibilatrix",
+        "ImageUrl": "pitulice_fluieratoare.jpg"
+    },
+    {
+        "CommonName": "Pitulice galbenă",
+        "ScientificName": "Regulus regulus",
+        "ImageUrl": "pitulice_galbena.jpg"
+    },
+    {
+        "CommonName": "Pitulice cu creastă roșie",
+        "ScientificName": "Regulus ignicapilla",
+        "ImageUrl": "pitulice_crestata.jpg"
+    },
+    {
+        "CommonName": "Ciocârlie de câmp",
+        "ScientificName": "Alauda arvensis",
+        "ImageUrl": "ciocarile_camp.jpg"
+    },
+    {
+        "CommonName": "Ciocârlie de pădure",
+        "ScientificName": "Lullula arborea",
+        "ImageUrl": "ciocarile_padure.jpg"
+    }
+]

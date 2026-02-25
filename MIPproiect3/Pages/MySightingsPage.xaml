@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.MySightingsPage"
+    BackgroundColor="#0A1F0A">
+
+    <Grid>
+
+        <Image Source="forest_bg.jpg"
+               Aspect="AspectFill"
+               Opacity="0.3" />
+
+        <BoxView>
+            <BoxView.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#000000AA" Offset="0.0" />
+                    <GradientStop Color="#0A1F0A" Offset="1.0" />
+                </LinearGradientBrush>
+            </BoxView.Background>
+        </BoxView>
+
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="📝 My Sightings"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <CollectionView x:Name="SightingsCollection"
+                            SelectionMode="None"
+                            VerticalOptions="FillAndExpand">
+
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Vertical" ItemSpacing="12" />
+                </CollectionView.ItemsLayout>
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BackgroundColor="#1C2A1C99"
+                               CornerRadius="15"
+                               Padding="15"
+                               HasShadow="True"
+                               BorderColor="#2F4A2F">
+
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnSightingTapped"
+                              CommandParameter="{Binding}" />
+                            </Frame.GestureRecognizers>
+
+
+
+                            <Grid RowDefinitions="Auto,Auto,Auto" ColumnDefinitions="*,Auto" ColumnSpacing="10">
+
+                                <Label Grid.Row="0" Grid.Column="0"
+                                       Text="{Binding Bird.CommonName}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       TextColor="White" />
+
+                                <Label Grid.Row="0" Grid.Column="1"
+                                       Text="{Binding Count, StringFormat='{0}x'}"
+                                       FontSize="18"
+                                       FontAttributes="Bold"
+                                       TextColor="#4CAF50"
+                                       VerticalOptions="Center" />
+
+                                <Label Grid.Row="1" Grid.ColumnSpan="2"
+                                       Text="{Binding Location}"
+                                       FontSize="14"
+                                       TextColor="#A5BFA5" />
+
+                                <Label Grid.Row="2" Grid.ColumnSpan="2"
+                                       Text="{Binding SightingDate, StringFormat='Seen on {0:dd MMM yyyy}'}"
+                                       FontSize="12"
+                                       TextColor="#6B8B6B" />
+                            </Grid>
+
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+            <Label x:Name="EmptyStateLabel"
+                   Text="No sightings yet. Add your first one!"
+                   TextColor="#A5BFA5"
+                   FontSize="16"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   IsVisible="False" />
+
+        </VerticalStackLayout>
+
+        <Grid x:Name="PopupContainer"
+              BackgroundColor="#00000088"
+              IsVisible="False"
+              InputTransparent="False">
+        </Grid>
+
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BirdCatalog.Pages.Admin.ManageBirdsPage"
+    Title="Admin - Manage Birds"
+    BackgroundColor="#0A1F0A">
+
+	<Grid>
+
+		<Image Source="forest_bg.jpg"
+               Aspect="AspectFill"
+               Opacity="0.3" />
+
+		<BoxView>
+			<BoxView.Background>
+				<LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+					<GradientStop Color="#000000AA" Offset="0.0" />
+					<GradientStop Color="#0A1F0A" Offset="1.0" />
+				</LinearGradientBrush>
+			</BoxView.Background>
+		</BoxView>
+
+		<Grid RowDefinitions="Auto,Auto,*" Padding="20">
+
+			<VerticalStackLayout Grid.Row="0" Spacing="8" Margin="0,10,0,20">
+				<Label Text="⚙️ Admin Tools"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center" />
+				<Label Text="Manage birds"
+                       FontSize="14"
+                       TextColor="#A5BFA5"
+                       HorizontalOptions="Center"
+                       Opacity="0.8" />
+			</VerticalStackLayout>
+
+			<Grid Grid.Row="1"
+                  ColumnDefinitions="*,*"
+                  ColumnSpacing="15"
+                  Margin="0,0,0,15">
+
+				<Frame Grid.Column="0"
+                       BackgroundColor="#4CAF50"
+                       CornerRadius="12"
+                       Padding="0"
+                       HasShadow="True">
+					<Button Text="➕ Add Bird"
+                            Clicked="OnAddBirdClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="White"
+                            FontSize="15"
+                            FontAttributes="Bold"
+                            HeightRequest="50" />
+				</Frame>
+			</Grid>
+
+			<CollectionView x:Name="BirdsCollection"
+                            Grid.Row="2"
+                            VerticalOptions="FillAndExpand"
+                            SelectionMode="None">
+
+				<CollectionView.ItemsLayout>
+					<LinearItemsLayout Orientation="Vertical" ItemSpacing="12" />
+				</CollectionView.ItemsLayout>
+
+				<CollectionView.ItemTemplate>
+					<DataTemplate>
+						<Frame BackgroundColor="#1C2A1C99"
+                               CornerRadius="15"
+                               Padding="15"
+                               HasShadow="True"
+                               BorderColor="#2F4A2F">
+
+							<Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="10">
+
+								<VerticalStackLayout Grid.Column="0"
+                                                     VerticalOptions="Center"
+                                                     Spacing="5">
+									<Label Text="{Binding CommonName}"
+                                           FontAttributes="Bold"
+                                           FontSize="18"
+                                           TextColor="White" />
+									<Label Text="{Binding ScientificName}"
+                                           FontSize="13"
+                                           FontAttributes="Italic"
+                                           TextColor="#A5BFA5" />
+									<Label Text="{Binding Category.Name}"
+                                           FontSize="11"
+                                           TextColor="#6B8B6B" />
+								</VerticalStackLayout>
+
+								<Button Grid.Column="1"
+                                        Text="✏️"
+                                        Clicked="OnEditBirdClicked"
+                                        CommandParameter="{Binding}"
+                                        BackgroundColor="#FFA726"
+                                        TextColor="White"
+                                        CornerRadius="8"
+                                        WidthRequest="50"
+                                        HeightRequest="50"
+                                        VerticalOptions="Center" />
+
+								<Button Grid.Column="2"
+                                        Text="🗑️"
+                                        Clicked="OnDeleteBirdClicked"
+                                        CommandParameter="{Binding}"
+                                        BackgroundColor="#E57373"
+                                        TextColor="White"
+                                        CornerRadius="8"
+                                        WidthRequest="50"
+                                        HeightRequest="50"
+                                        VerticalOptions="Center" />
+
+							</Grid>
+
+						</Frame>
+					</DataTemplate>
+				</CollectionView.ItemTemplate>
+
+			</CollectionView>
+
+		</Grid>
+
+		<Grid x:Name="PopupContainer"
+	  BackgroundColor="#00000088"
+	  IsVisible="False"
+	  InputTransparent="False" />
+
+
+	</Grid>
+
+</ContentPage>
